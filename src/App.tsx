@@ -2,16 +2,13 @@ import { Fragment, useEffect, useState, type ReactNode } from "react"
 import { AnimatePresence, MotionConfig, motion } from "framer-motion"
 import {
   BarChart3,
-  ChefHat,
   ClipboardCheck,
   Database,
-  Dumbbell,
   Ear,
   FileSpreadsheet,
   GraduationCap,
   Mail,
   MessagesSquare,
-  Music,
   Palette,
   Sparkles,
   Workflow,
@@ -25,7 +22,6 @@ const EMAIL = "jean.elie.bargy@gmail.com"
 const TRAIT_ICONS = [<Ear size={20} />, <Sparkles size={20} />, <ClipboardCheck size={20} />]
 const DOMAIN_ICONS = [<GraduationCap size={26} />, <BarChart3 size={26} />, <Workflow size={26} />]
 const TOOL_ICONS = [<FileSpreadsheet size={18} />, <Database size={18} />, <MessagesSquare size={18} />, <Palette size={18} />]
-const LIFE_ICONS = [<Dumbbell size={18} />, <Music size={18} />, <ChefHat size={18} />]
 
 // "Qui *je suis*" -> "Qui " + <em>je suis</em>
 function em(text: string): ReactNode {
@@ -318,13 +314,6 @@ export default function App() {
                 </div>
               </Reveal>
 
-              <Reveal className="bento-life" delay={0.24}>
-                <div className="bento-card life">
-                  {t.skills.life.map((text, i) => (
-                    <span key={text}>{LIFE_ICONS[i]} {text}</span>
-                  ))}
-                </div>
-              </Reveal>
             </div>
           </div>
         </section>

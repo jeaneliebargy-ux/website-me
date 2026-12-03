@@ -105,7 +105,7 @@ const fr: Content = {
     titleMain: "Sales Operations & Enablement",
     titleBottom: "",
     description:
-      "J'ai construit des outils d'aide à la vente et j'ai vendu moi-même. Je cherche un poste de Sales Operations ou Sales Enablement à Lyon ou en Suisse romande.",
+      "J'ai construit des outils d'aide à la vente, et j'ai aussi vendu moi-même. Je cherche un poste de Sales Operations ou de Sales Enablement à Lyon ou en Suisse romande.",
     primary: "Voir mon parcours",
     secondary: "Me contacter",
   },
@@ -118,17 +118,17 @@ const fr: Content = {
   profile: {
     kicker: "Profil",
     title: "Qui *je suis*",
-    text: "J'aide les équipes commerciales à vendre plus facilement : les bons outils, les bonnes informations, les bons arguments, au bon moment. J'ai travaillé côté siège (innocent), côté terrain et partenaires (Zirkonzahn) et côté vente (LegalPlace), ce qui m'aide à comprendre les contraintes de ceux qui utilisent ces outils. Basé à Montpellier, je cherche un **poste salarié** de Sales Operations ou Sales Enablement, à Lyon ou en Suisse romande.",
+    text: "J'aide les équipes commerciales à vendre plus facilement : les bons outils, les bonnes informations, les bons arguments, au bon moment. J'ai travaillé au siège (innocent), sur le terrain avec des partenaires (Zirkonzahn) et dans la vente (LegalPlace). Cela m'aide à comprendre les contraintes de ceux qui utilisent ces outils. Basé à Montpellier, je cherche un **poste salarié** de Sales Operations ou Sales Enablement, à Lyon ou en Suisse romande.",
     traits: [
       { title: "Écouter le terrain.", text: "Comprendre comment les commerciaux travaillent avant de leur proposer quoi que ce soit." },
       { title: "Simplifier.", text: "Un outil utile est un outil que l'on ouvre sans y penser." },
       { title: "Livrer du concret.", text: "Des fichiers, des argumentaires, des process, pas seulement des recommandations." },
     ],
     figures: [
-      { value: "1er sur 13", label: "de mes ventes d'un nouveau produit de formation, deux mois consécutifs (LegalPlace)" },
+      { value: "1er sur 13", label: "conseillers pour mes ventes d'un nouveau produit de formation, deux mois de suite (LegalPlace)" },
       { value: "Master 2", label: "mémoire sur les outils d'aide à la vente" },
       { value: "4 pays", label: "de territoire couvert (France, Belgique, Luxembourg, Suisse)" },
-      { value: "100+", label: "clients B2B suivis" },
+      { value: "100+", label: "clients professionnels suivis" },
     ],
   },
   journey: {
@@ -146,9 +146,9 @@ const fr: Content = {
         place: "Montpellier",
         points: [
           "Vente et conseil auprès des entrepreneurs, avec Salesforce et suivi du panier moyen.",
-          "Mes ventes personnelles : 1er sur 13 conseillers de l'équipe, deux mois de suite, sur un nouveau produit de formation pour entrepreneurs (éligible au CPF).",
+          "Mes ventes personnelles m'ont classé 1er sur 13 conseillers de l'équipe deux mois de suite, sur un nouveau produit de formation pour entrepreneurs (éligible au CPF, compte personnel de formation).",
           "Masterclass d'argumentaire pour lancer ce produit.",
-          "Usage des données de l'équipe pour comparer les pratiques.",
+          "Analyse des données de l'équipe pour comparer les pratiques.",
         ],
       },
       {
@@ -159,11 +159,11 @@ const fr: Content = {
         period: "Nov. 2023 – août 2025",
         place: "Tyrol du Sud, Italie",
         points: [
-          "Études de marché et analyse du travail de l'équipe avec les partenaires, présentées au PDG.",
+          "Études de marché et analyse du travail avec les partenaires, présentées au PDG (directeur général).",
           "Transfert de connaissances produit aux partenaires.",
-          "Fichiers de référencement et utilisation de l'ERP Radix.",
-          "Co-pilotage d'un territoire de 4 pays (France, Belgique, Luxembourg, Suisse) avec 2 partenaires locaux, et relation avec plus de 100 clients B2B.",
-          "5 à 6 événements (salons, formations clients) organisés comme leviers commerciaux.",
+          "Fichiers de référencement et utilisation de l'ERP (logiciel de gestion) Radix.",
+          "Co-pilotage d'un territoire de 4 pays (France, Belgique, Luxembourg, Suisse) avec 2 partenaires locaux. Relation avec plus de 100 clients professionnels.",
+          "5 à 6 événements (salons, formations clients) organisés pour soutenir les ventes.",
         ],
       },
       {
@@ -175,7 +175,7 @@ const fr: Content = {
         place: "Paris",
         points: [
           "Relais entre le siège et la force de vente.",
-          "Book de vente et dossier numérique pour la force de vente.",
+          "Book de vente (support commercial) et dossier numérique pour les commerciaux.",
           "Journées terrain avec des commerciaux.",
           "Mémoire de Master 2 sur les outils d'aide à la vente.",
         ],
@@ -189,7 +189,7 @@ const fr: Content = {
         place: "Paris",
         points: [
           "Outils marketing pour soutenir la force de vente.",
-          "Étude des techniques d'orthodontie pour expliquer les aligneurs aux patients et aux omnipraticiens.",
+          "Étude des techniques d'orthodontie pour expliquer les aligneurs (gouttières transparentes) aux patients et aux dentistes généralistes.",
         ],
       },
     ],
@@ -209,7 +209,7 @@ const fr: Content = {
     studies: [
       { years: "2021 – 2023", title: "Master 2 Management et Business Development", school: "Montpellier Management", text: "Stratégie d'entreprise, développement de marchés, gestion opérationnelle." },
       { years: "2020 – 2021", title: "Licence Management Stratégie", school: "Montpellier Management", text: "Analyse stratégique, traitement de données, gestion financière." },
-      { years: "2018 – 2020", title: "Classe préparatoire CPGE", school: "Lycée Jean-Mermoz · ENS Paris-Saclay D2", text: "Économie, finance, mathématiques appliquées." },
+      { years: "2018 – 2020", title: "Classe préparatoire aux grandes écoles (CPGE)", school: "Lycée Jean-Mermoz · ENS Paris-Saclay D2", text: "Économie, finance, mathématiques appliquées." },
     ],
     languagesTitle: "Langues",
     languages: [
@@ -228,7 +228,7 @@ const fr: Content = {
     life: ["Course, basket, escalade, cyclisme, rugby", "Jazz, rap, rock, gospel", "Cuisine"],
   },
   ai: {
-    kicker: "L'IA, mon plus",
+    kicker: "L'IA, mon atout",
     title: "L'IA au service des *équipes commerciales*",
     intro: "J'automatise le répétitif pour que les commerciaux gardent leur temps pour leurs clients. Depuis septembre 2026, je me forme à l'IA avec un parcours en ligne (vidéos) et je m'exerce avec Claude.",
     tablist: "Domaines",
@@ -236,7 +236,7 @@ const fr: Content = {
       {
         key: "Enablement",
         lead: "Mettre les bonnes informations entre les mains des commerciaux.",
-        uses: ["Relecture critique d'un livrable avant diffusion, avec un agent relecteur"],
+        uses: ["Relecture critique d'un livrable avant diffusion, avec un assistant IA relecteur"],
       },
       {
         key: "Reporting",
@@ -246,7 +246,7 @@ const fr: Content = {
       {
         key: "Process",
         lead: "Repérer ce qui fait perdre du temps, puis le simplifier.",
-        uses: ["Audit d'un processus et rétroplannings préparés plus vite"],
+        uses: ["Audit d'un processus, et plannings à rebours (rétroplannings) préparés plus vite"],
       },
     ],
   },
@@ -269,7 +269,7 @@ const fr: Content = {
     title: "Pourquoi je m'y suis *mis*",
     quote: "Redonner du temps à l'humain.",
     p1: "Ce qui me motive, c'est de rendre le travail des autres plus simple. Je suis à l'aise avec les chiffres quand ils servent à décider et à aider, et l'IA me permet d'automatiser le répétitif pour consacrer plus de temps à l'écoute du terrain.",
-    p2: "Depuis août 2026, je me forme à l'IA avec un parcours en ligne (vidéos) et je m'exerce avec Claude.",
+    p2: "Depuis septembre 2026, je me forme à l'IA avec un parcours en ligne (vidéos) et je m'exerce avec Claude.",
   },
   method: {
     kicker: "Méthode",
@@ -298,10 +298,10 @@ const fr: Content = {
   contact: {
     kicker: "Contact",
     title: "Envie d'*échanger* ?",
-    text: "Je cherche à rejoindre une équipe commerciale comme Sales Operations ou Sales Enablement, à Lyon ou en Suisse romande, avec le terrain, les outils et l'IA comme leviers.",
+    text: "Je cherche à rejoindre une équipe commerciale comme Sales Operations ou Sales Enablement, à Lyon ou en Suisse romande. Le terrain, les outils et l'IA sont mes leviers.",
   },
   keyFigures: { kicker: "Chiffres clés", title: "En *chiffres*" },
-  footer: "Jean-Elie · Portfolio en construction · 2026",
+  footer: "Jean-Elie · 2026",
 }
 
 const en: Content = {
@@ -430,7 +430,7 @@ const en: Content = {
     studiesTitle: "Education",
     studies: [
       { years: "2021 – 2023", title: "Master 2 in Management and Business Development", school: "Montpellier Management", text: "Business strategy, market development, operational management." },
-      { years: "2020 – 2021", title: "Bachelor's Degree in Management Stratégie", school: "Montpellier Management", text: "Strategic analysis, data processing, financial management." },
+      { years: "2020 – 2021", title: "Bachelor's Degree in Strategic Management", school: "Montpellier Management", text: "Strategic analysis, data processing, financial management." },
       { years: "2018 – 2020", title: "Preparatory Classes (CPGE)", school: "Lycée Jean-Mermoz · ENS Paris-Saclay D2", text: "Economics, finance, applied mathematics." },
     ],
     languagesTitle: "Languages",
@@ -450,7 +450,7 @@ const en: Content = {
     life: ["Running, basketball, climbing, cycling, rugby", "Jazz, rap, rock, gospel", "Cooking"],
   },
   ai: {
-    kicker: "AI, my plus",
+    kicker: "AI, my strength",
     title: "AI to support *sales teams*",
     intro: "I automate the repetitive so salespeople keep their time for their customers. Since September 2026, I have been training in AI with an online video course and practising with Claude.",
     tablist: "Fields",
@@ -458,7 +458,7 @@ const en: Content = {
       {
         key: "Enablement",
         lead: "Put the right information in salespeople's hands.",
-        uses: ["Critical review of a deliverable before it goes out, with a reviewer agent"],
+        uses: ["Critical review of a deliverable before it goes out, with an AI reviewer assistant"],
       },
       {
         key: "Reporting",
@@ -491,7 +491,7 @@ const en: Content = {
     title: "Why I *got into it*",
     quote: "Giving time back to people.",
     p1: "What motivates me is making other people's work simpler. I am comfortable with numbers when they help to decide and to support, and AI lets me automate the repetitive so I can spend more time listening to the field.",
-    p2: "Since August 2026, I have been training in AI with an online video course and practising with Claude.",
+    p2: "Since September 2026, I have been training in AI with an online video course and practising with Claude.",
   },
   method: {
     kicker: "Method",
@@ -523,7 +523,7 @@ const en: Content = {
     text: "I am looking to join a sales team in Sales Operations or Sales Enablement, in Lyon or French-speaking Switzerland, with the field, tools and AI as levers.",
   },
   keyFigures: { kicker: "Key figures", title: "In *figures*" },
-  footer: "Jean-Elie · Portfolio under construction · 2026",
+  footer: "Jean-Elie · 2026",
 }
 
 export const content: Record<Lang, Content> = { fr, en }
