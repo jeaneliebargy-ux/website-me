@@ -229,12 +229,12 @@ export default function ShaderHero({
             <motion.span
               className="mb-2 block text-3xl font-light tracking-wider md:text-5xl lg:text-6xl"
               style={{
-                background: "linear-gradient(135deg, #f3f2e6 0%, #b9c47c 30%, #c9b26b 70%, #f3f2e6 100%)",
+                background: "linear-gradient(135deg, #fbf8e8 0%, #dfe5a6 30%, #ecdca0 70%, #fbf8e8 100%)",
                 backgroundSize: "200% 100%",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
-                filter: "url(#text-glow)",
+                filter: "drop-shadow(0 2px 10px rgba(20, 26, 16, 0.85))",
               }}
               animate={reduceMotion ? undefined : { backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"] }}
               transition={{ duration: 8, repeat: Number.POSITIVE_INFINITY, ease: "linear" }}
